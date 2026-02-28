@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-black: #0B0B0B;
+  --color-gold: #C6A75E;
+  --color-white: #FFFFFF;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
